@@ -8,9 +8,9 @@ Mein Schwerpunkt liegt in der Fullstack-Entwicklung – von modernen Benutzerobe
 
 Neben der Entwicklung von Anwendungen beschäftige ich mich mit DevOps- und DevSecOps-Praktiken, um den gesamten Entwicklungsprozess von der Programmierung über die Automatisierung bis zur sicheren Bereitstellung besser zu verstehen.
 
-## Technologien & Tools
+## 🛠️ Technologien & Tools
 
-### Fullstack-Entwicklung
+### 🎨 Fullstack-Entwicklung 
 
 **Frontend**
 
@@ -22,7 +22,7 @@ Neben der Entwicklung von Anwendungen beschäftige ich mich mit DevOps- und DevS
 * Komponentenbasierte UI-Entwicklung
 * Integration von REST-APIs
 
-**Backend & APIs**
+### ⚙️ Backend & APIs
 
 * Python
 * FastAPI
@@ -37,7 +37,7 @@ Ich entwickle strukturierte Anwendungen mit Fokus auf:
 * Validierung und sichere Datenverarbeitung
 * wartbaren und skalierbaren Code
 
-**Datenbanken**
+### 🗄️ Datenbanken
 
 * PostgreSQL
 * SQLite
@@ -46,7 +46,7 @@ Ich entwickle strukturierte Anwendungen mit Fokus auf:
 * Datenbankdesign
 * Migrationen mit Alembic
 
-### DevOps & DevSecOps
+### 🔐 DevOps & DevSecOps
 
 * Docker & Containerisierung
 * CI/CD-Pipelines
@@ -57,7 +57,7 @@ Ich entwickle strukturierte Anwendungen mit Fokus auf:
 Mein Ziel ist es, den gesamten Entwicklungsprozess zu verstehen – von der ersten Idee über die Implementierung bis hin zum automatisierten Deployment.
 
 
-## Aktuell beschäftige ich mich mit
+## 📚 Aktuell beschäftige ich mich mit
 
 * Fullstack-Anwendungsentwicklung
 * API-Design und Softwarearchitektur
@@ -66,14 +66,14 @@ Mein Ziel ist es, den gesamten Entwicklungsprozess zu verstehen – von der erst
 * DevSecOps und sicheren Entwicklungsprozessen
 * Verbesserung der Codequalität und Entwicklungsabläufe
 
-## Ziele
+## 🎯 Engineering Fokus
 
 * Moderne und zuverlässige Software entwickeln
 * Ganzheitliche Kenntnisse über die Entwicklung und den Betrieb von Anwendungen aufbauen
 * Saubere, sichere und wartbare Lösungen erstellen
 * Eigene Projekte kontinuierlich weiterentwickeln
 
-## Kontakt
+## 📫 Kontakt
 
 * Email: tscheiermann.dev@gmail.com
 
